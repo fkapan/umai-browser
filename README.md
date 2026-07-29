@@ -6,8 +6,11 @@ Download : https://upload.detera.net/u3qOdLfH
 
 > **Durum:** Beta  
 > **Dağıtım modeli:** Kapalı kaynak / kurulum paketi  
-> **Platform:** Windows  
+> **Platform:** Windows 
 > **Geliştirici:** Furkan Kapan
+
+
+<img width="1437" height="972" alt="resim" src="https://github.com/user-attachments/assets/6af4f938-f101-4104-bcdc-7d46f720bd7e" />
 
 ## Genel Bakış
 
