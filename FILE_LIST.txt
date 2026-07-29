@@ -1,0 +1,11 @@
+.github/ISSUE_TEMPLATE/bug_report.md
+.github/ISSUE_TEMPLATE/feature_request.md
+CHANGELOG.md
+NOTICE.md
+PRIVACY.md
+README.en.md
+README.md
+RELEASE_NOTES_v0.1.0-beta.md
+SECURITY.md
+SUPPORT.md
+docs/INSTALLATION.md
