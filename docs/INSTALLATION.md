@@ -1,5 +1,7 @@
 # UMAI Browser Kurulum Rehberi
 
+Link : https://upload.detera.net/u3qOdLfH
+
 ## Sistem Gereksinimleri
 
 Önerilen temel ortam:
