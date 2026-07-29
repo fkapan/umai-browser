@@ -1,5 +1,5 @@
 # Güvenlik Politikası
-
+Virus Total : 62392f83e498c69e4b442196bed14b1b7fd7df4fcda8a582ce183f51e66ba7c5
 ## Desteklenen Sürümler
 
 UMAI Browser şu anda beta aşamasındadır. Güvenlik düzeltmeleri öncelikli olarak en güncel beta sürümüne uygulanır.
