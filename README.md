@@ -1,5 +1,7 @@
 # UMAI Browser
 
+Download : https://upload.detera.net/u3qOdLfH
+
 **UMAI Browser**, teknik ekiplerin günlük araştırma, inceleme, troubleshooting ve bilgi yönetimi çalışmalarını daha düzenli ve verimli hale getirmek amacıyla geliştirilen, **yerel-öncelikli (local-first) yapay zekâ destekli bir Windows masaüstü uygulamasıdır**.
 
 > **Durum:** Beta  
